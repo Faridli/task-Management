@@ -1,2 +1,4 @@
 task_env/ 
 __pycache__/ 
+config.bat
+node_modules

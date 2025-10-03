@@ -7,4 +7,7 @@ def home(request):
 def contact(request):
     return HttpResponse("<h1 style='color:green;'>This is contact page</h1>") 
 def show_task(request):
-    return HttpResponse('This is our tasks page')
+    return HttpResponse('This is our tasks page') 
+
+def dashboard(request, id):
+    return HttpResponse("This is dashboard")
